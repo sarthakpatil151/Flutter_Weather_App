@@ -1,0 +1,29 @@
+name: flutter_weather_app
+description: A clean, modern Flutter Weather Application for beginners using OpenWeatherMap API.
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # http is used to make API calls to retrieve weather data from OpenWeatherMap
+  http: ^1.1.0
+
+  # intl is used for string formatting, such as title-casing descriptions and dates
+  intl: ^0.18.1
+
+  # cupertino_icons is included by default for iOS-styled icons if needed
+  cupertino_icons: ^1.0.5
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.1
+
+flutter:
+  uses-material-design: true
